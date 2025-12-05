@@ -1,4 +1,4 @@
-###  Cooperative Thermal Alert Network - IoT Group Assignment Report
+###  Cooperative Thermal Alert Network ### 
 
 
 1. Introduction:
